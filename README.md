@@ -16,6 +16,17 @@ Information Retrieval coursework at Amirkabir University of Technology. The orig
 
 The archived coursework uses Hazm and reads its original news collection and token artifact. The demonstration uses Python's standard library and includes its own [example documents](examples/news.json).
 
+## How positions affect a match
+
+The demo numbers title and article tokens together from zero. For the bundled query `هوش مصنوعی`, the next token must be `مصنوعی` immediately after a position containing `هوش`.
+
+| Example document | Positions of `هوش` | Positions of `مصنوعی` | Consecutive matching pairs |
+| --- | --- | --- | --- |
+| D1 · خبرهای هوش مصنوعی | 1, 10 | 2, 11 | 1 → 2 and 10 → 11 |
+| D3 · نمایشگاه پروژه‌های دانشگاهی | 10 | 11 | 10 → 11 |
+
+Reversing the two tokens still returns D1 and D3 in ordinary matching, which considers the union of per-term candidates. With `--phrase`, the reversed query returns no documents. With `--phrase --champions 1`, the original query returns only D1 because the demo truncates each term's candidates by occurrence count **before** verifying offsets. This shows how candidate pruning can remove a valid phrase result. [Bundled examples](examples/news.json) · [Candidate selection](search.py)
+
 ## Data sources
 
 | Input | What it contains | How to use it |
