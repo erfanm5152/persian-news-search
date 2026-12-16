@@ -2,6 +2,12 @@
 
 Information Retrieval coursework at Amirkabir University of Technology. The original Phase 1 notebooks develop Persian text preprocessing and inverted indexing. The standalone Phase 2 demo rebuilds a positional index and ranks a small bundled corpus of four example articles.
 
+| Archived phase | Problem and method |
+| --- | --- |
+| [Phase 1.1](coursework/phase-1-1/) | Normalize, tokenize and lemmatize Persian text. |
+| [Phase 1.2](coursework/phase-1-2/) | Construct positional postings. |
+| [Phase 1.3](coursework/phase-1-3/) | Combine the index and query processing. |
+
 ## From a query to ranked results
 
 1. Normalize common Arabic letter variants to their Persian equivalents and tokenize the title, body and query.
