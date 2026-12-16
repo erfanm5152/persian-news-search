@@ -16,6 +16,14 @@ Information Retrieval coursework at Amirkabir University of Technology. The orig
 
 The archived coursework uses Hazm and reads its original news collection and token artifact. The demonstration uses Python's standard library and includes its own [example documents](examples/news.json).
 
+## Data sources
+
+| Input | What it contains | How to use it |
+| --- | --- | --- |
+| `IR_data_news_12k.json` | 12,202 articles from the Phase 1 course archive. All URL hosts in the file point to [Fars News Agency](https://farsnews.ir/). | Use the copy supplied with the course for the [archived notebooks](coursework/). The publisher link identifies the source of the articles. |
+| `IR_data_news_5k.json` | 5,000 articles from the Phase 2 coursework, with URLs from the same publisher. | Use the original Phase 2 course file when reproducing work at that scale. |
+| [`examples/news.json`](examples/news.json) | Four synthetic Persian articles written for the standalone example. | Run `python search.py` as shown below to reproduce the example scores. |
+
 ## Run the examples
 
 ```bash
